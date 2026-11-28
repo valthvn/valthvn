@@ -1,17 +1,17 @@
 {
   "username": "valthvn",
-  "generated_at": "2026-11-27T16:44:01Z",
+  "generated_at": "2026-11-28T15:36:41Z",
   "range": {
-    "start": "2025-11-28",
-    "end": "2026-11-27"
+    "start": "2025-11-29",
+    "end": "2026-11-28"
   },
   "total_contributions": 313,
   "active_days": 41,
   "avg_per_active_day": 7.6,
   "current_streak": {
-    "length": 2,
-    "start": "2026-11-25",
-    "end": "2026-11-26"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 20,
@@ -77,10 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
     {
       "date": "2025-11-29",
       "count": 0
@@ -1535,6 +1531,10 @@
     },
     {
       "date": "2026-11-27",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
       "count": 0
     }
   ]
